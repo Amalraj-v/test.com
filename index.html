@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Battery Education Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script src="test.js"></script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+  <img src="WIN_20250814_10_58_14_Pro.jpg" alt="TEST" width="500Px" hight="400px" display= "flex" justify-content="center" align-item="center">
+<!-- Top App Bar -->
+<div class="flex items-center bg-[#111c22] p-4 pb-2 justify-between border-b border-[#325567]/50">
+<div class="flex shrink-0 items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">battery_horiz_075</span>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1">Battery Education Dashboard</h2>
+</div>
+</div>
+<!-- Tabs Navigation -->
+<div>
+<div class="flex border-b border-[#325567] px-4 gap-8">
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-primary text-white pb-[13px] pt-4" href="#">
+<p class="text-white text-sm font-bold leading-normal tracking-[0.015em]">Energy Storage</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#92b7c9] pb-[13px] pt-4 hover:border-b-primary/50 hover:text-white transition-colors" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]"><a style="color: white;" href="quiz.html">Classifications</a></p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#92b7c9] pb-[13px] pt-4 hover:border-b-primary/50 hover:text-white transition-colors" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">History</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#92b7c9] pb-[13px] pt-4 hover:border-b-primary/50 hover:text-white transition-colors" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]">Forms &amp; Bundles</p>
+</a>
+<a class="flex flex-col items-center justify-center border-b-[3px] border-b-transparent text-[#92b7c9] pb-[13px] pt-4 hover:border-b-primary/50 hover:text-white transition-colors" href="#">
+<p class="text-sm font-bold leading-normal tracking-[0.015em]" href="quiz.html">Applications</p>
+</a>
+</div>
+</div>
+<main class="flex-1 p-4 md:p-6 lg:p-8 space-y-8">
+<!-- Tab 1: Energy Storage System -->
+<section id="energy-storage">
+<h1 class="text-white tracking-light text-[32px] font-bold leading-tight px-4 text-left pb-3 pt-6">Battery as an Energy Storage System</h1>
+<p class="text-[#92b7c9] text-base font-normal leading-normal pb-3 pt-1 px-4 max-w-4xl">
+                    An infographic explaining the charge/discharge cycle with animated icons for electron flow. Key components (anode, cathode, electrolyte, separator) are visually labeled.
+                </p>
+<div class="flex w-full grow bg-[#111c22] @container py-3 px-4">
+<div class="w-full gap-4 overflow-hidden bg-[#111c22] aspect-[2/1] flex rounded-xl border border-[#325567]/50 bg-background-dark p-4">
+<div class="w-full bg-center bg-no-repeat bg-contain aspect-auto flex-1" data-alt="Infographic of a battery charge and discharge cycle showing anode, cathode, electrolyte, and electron flow." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAmxiEHwWzsKnypqzTmA54ygTuIk0AVz8a9eFIQhCxaQyAiF2YYJV9Nx7cfplWuunyMnx7T8RCc7G_EXNfKxjv7hLRKCVWP016d1X7galzUvUUjmNErlCWG70zNk65M8uQ_KClf9l4iv6_yiPizCqDIj2O_sOiYiuYM1QMkrKbwTClFRrLEs7yWU9CkH2f-pUmstQs_hoo29SMZRZR6Oga7ZCu1GmsTEX_6u5lbb60iFa3i4n5wTgYdQ3HEjc5BkEAkL5m0oRGDBt4");'></div>
+</div>
+</div>
+<!-- Learn More Button -->
+<div class="px-4 mt-4">
+<button class="bg-primary text-white font-bold py-2 px-6 rounded-lg hover:bg-primary/90 transition-colors flex items-center gap-2">
+<span>Learn More</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Persistent Mini-Quiz Section -->
+<section class="px-4 pt-8">
+<div class="bg-[#1a2831] border border-[#325567]/50 rounded-xl p-6">
+<div class="flex justify-between items-center">
+<h3 class="text-xl font-bold text-white">Mini-Quiz: Check Your Knowledge</h3>
+<span class="material-symbols-outlined text-[#92b7c9] cursor-pointer">expand_less</span>
+</div>
+<p class="text-[#92b7c9] mt-2 mb-6">What is the function of the separator in a battery cell?</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<button class="text-left p-4 bg-[#2c3e4a] border border-transparent rounded-lg hover:border-primary transition-all">
+<span class="text-white">A) To store energy</span>
+</button>
+<button class="text-left p-4 bg-[#2c3e4a] border border-transparent rounded-lg hover:border-primary transition-all">
+<span class="text-white">B) To prevent short circuits between the anode and cathode</span>
+</button>
+<button class="text-left p-4 bg-[#2c3e4a] border border-transparent rounded-lg hover:border-primary transition-all">
+<span class="text-white">C) To act as the main conductor of electrons</span>
+</button>
+<button class="text-left p-4 bg-[#2c3e4a] border border-transparent rounded-lg hover:border-primary transition-all">
+<span class="text-white">D) To generate the electrolyte</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+</div>
+</body></html>
